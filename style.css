@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+/* Page background */
+body {
+    background-color: #f2f4f7;
+    color: #2c2c2c;
+}
+
+/* Navigation bar */
+nav {
+    background-color: #ffffff;
+    padding: 14px 0;
+    text-align: center;
+    border-bottom: 1px solid #dcdcdc;
+}
+
+nav a {
+    text-decoration: none;
+    margin: 0 18px;
+    color: #1f4fd8;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main content container */
+.container {
+    background-color: #ffffff;
+    width: 85%;
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 40px;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    color: #1f4fd8;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+h2 {
+    color: #1f4fd8;
+    margin: 25px 0 12px;
+    font-size: 20px;
+    border-bottom: 2px solid #e6e6e6;
+    padding-bottom: 6px;
+}
+
+h3 {
+    font-size: 17px;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+/* Paragraphs & lists */
+p {
+    font-size: 15.5px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+ul {
+    margin-left: 22px;
+}
+
+li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+    font-size: 15.5px;
+}
+
+/* Profile image */
+.profile-img {
+    display: block;
+    margin: 0 auto 18px;
+    width: 140px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #1f4fd8;
+    object-fit: cover;
+}
+
+/* Project blocks */
+.project {
+    background-color: #f8f9fb;
+    padding: 18px;
+    border-left: 4px solid #1f4fd8;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 14px;
+    color: #555;
+    font-size: 14px;
+}
